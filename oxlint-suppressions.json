@@ -116,11 +116,6 @@
       "count": 1
     }
   },
-  "src/Features/Capture/Capture.tsx": {
-    "react/refs": {
-      "count": 1
-    }
-  },
   "src/Features/Capture/useMicrophone.test.tsx": {
     "typescript/no-unsafe-type-assertion": {
       "count": 1
@@ -168,16 +163,6 @@
   "src/Features/Editor/AdHocTune.ts": {
     "typescript/no-unsafe-type-assertion": {
       "count": 1
-    }
-  },
-  "src/Features/Editor/Editor.tsx": {
-    "react/refs": {
-      "count": 3
-    }
-  },
-  "src/Features/Editor/EditorCanvas.tsx": {
-    "react/refs": {
-      "count": 3
     }
   },
   "src/Features/Editor/EditorHistory.integration.test.tsx": {
@@ -253,7 +238,7 @@
   },
   "src/Features/Editor/useEditorGestures.ts": {
     "react/refs": {
-      "count": 2
+      "count": 1
     }
   },
   "src/Features/Editor/useEditorHistoryKeys.ts": {
