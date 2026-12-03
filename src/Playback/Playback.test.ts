@@ -76,14 +76,9 @@ async function fakeAudio() {
       return node;
     },
   };
-  vi.stubGlobal(
-    "AudioContext",
-    class {
-      constructor() {
-        return audio;
-      }
-    },
-  );
+  vi.stubGlobal("AudioContext", function FakeAudioContext() {
+    return audio;
+  });
   const { playNotes } = await import("./Playback");
   return { audio, stops, starts, ramps, frequencies, detunes, playNotes };
 }
